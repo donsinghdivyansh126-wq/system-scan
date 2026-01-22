@@ -1,0 +1,44 @@
+Don’t click on any link !
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>System Scan</title>
+  <style>
+    body {
+      background: black;
+      color: #00ff00;
+      font-family: monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    pre {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+<pre id="msg">Scanning device...
+Establishing secure connection...
+</pre>
+
+<script>
+setTimeout(() => {
+  document.getElementById("msg").textContent =
+`ACCESS LOGGED
+
+Device fingerprint stored
+Session ID: 9F3A-22X
+Timestamp: just now
+
+You may close this tab.`;
+}, 2500);
+</script>
+
+</body>
+</html>
